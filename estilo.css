@@ -1,0 +1,36 @@
+:root{
+  --obsidian:#0f172a; --preto:#080808; --ambar:#d97706; --ambar-claro:#f59e0b;
+  --texto:#e5e7eb; --suave:#a8b1c2; --cartao:#131c30; --linha:#26324b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--preto);color:var(--texto);font:17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+a{color:var(--ambar-claro)}
+.caixa{width:min(1040px,100% - 40px);margin-inline:auto}
+header{background:linear-gradient(180deg,var(--obsidian),var(--preto));border-bottom:2px solid var(--ambar)}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:16px 0}
+.marca{font-weight:800;letter-spacing:.12em;color:#fff;text-decoration:none}
+.marca span{color:var(--ambar-claro)}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:var(--suave);text-decoration:none}
+nav a:hover,nav a:focus-visible,nav a[aria-current]{color:#fff}
+.heroi{padding:72px 0 56px}
+h1{font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.15;color:#fff;max-width:20ch;margin-bottom:20px}
+h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.25;color:#fff;margin-bottom:20px}
+h3{font-size:1.1rem;color:#fff;margin-bottom:8px}
+.sub{font-size:1.2rem;color:var(--suave);max-width:58ch}
+.acoes{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.botao{display:inline-block;padding:14px 24px;border-radius:8px;background:var(--ambar);color:#111;font-weight:700;text-decoration:none}
+.botao.vazado{background:transparent;color:#fff;border:1px solid var(--linha)}
+section{padding:52px 0;border-top:1px solid var(--linha)}
+.grade{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.cartao{background:var(--cartao);border:1px solid var(--linha);border-radius:12px;padding:22px}
+.cartao p{color:var(--suave)}
+.passo{color:var(--ambar-claro);font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+.nota{font-size:.9rem;color:var(--suave);margin-top:16px}
+article{max-width:70ch;padding:48px 0}
+article h2{margin-top:36px}
+article p,article ul{margin-bottom:16px}
+article ul{padding-left:22px}
+.meta{color:var(--suave);font-size:.9rem}
+footer{border-top:2px solid var(--ambar);background:var(--obsidian);padding:32px 0;color:var(--suave);font-size:.92rem;margin-top:24px}
